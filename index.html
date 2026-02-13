@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduGems in the Scottish Curriculum</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .icon-box {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header -->
+    <header class="gradient-bg text-white py-16 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 tracking-tight">EduGems 💎</h1>
+            <p class="text-xl md:text-2xl font-medium opacity-90 mb-8">Empowering Scottish Teachers with Gemini AI</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://www.edugems.ai/home" target="_blank" class="bg-white text-indigo-600 px-8 py-3 rounded-full font-bold shadow-lg hover:bg-opacity-90 transition">Explore EduGems Site</a>
+                <a href="#explore" class="bg-indigo-500 bg-opacity-30 border border-white border-opacity-40 px-8 py-3 rounded-full font-bold hover:bg-opacity-40 transition">View Curricular Examples</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Intro Section -->
+    <section class="py-12 px-6 max-w-5xl mx-auto">
+        <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 text-center">
+            <h2 class="text-2xl font-bold mb-4 text-slate-800">What are Gems?</h2>
+            <p class="text-lg text-slate-600 leading-relaxed">
+                Gems are custom versions of Google Gemini designed for specific educational tasks. 
+                Below are ways to align these powerful tools with the <strong>Scottish Curriculum for Excellence (CfE)</strong> to save time and enhance learning.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <main id="explore" class="py-12 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Expressive Arts -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 card-hover">
+                <div class="icon-box bg-pink-100 text-pink-600">🎨</div>
+                <h3 class="text-xl font-bold mb-2">Expressive Arts</h3>
+                <p class="text-sm text-indigo-600 font-semibold mb-4 italic">EXA 2-12a | EXA 1-18a</p>
+                <ul class="space-y-4 text-slate-600 text-sm">
+                    <li><strong>AI Role Play:</strong> Interview characters from Scottish plays like <em>The Cheviot, the Stag and the Black, Black Oil</em>.</li>
+                    <li><strong>Song Lyrics:</strong> Generate lyrics based on the Highland Clearances for musical composition.</li>
+                </ul>
+            </div>
+
+            <!-- Health and Wellbeing -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 card-hover">
+                <div class="icon-box bg-green-100 text-green-600">🧘</div>
+                <h3 class="text-xl font-bold mb-2">Health & Wellbeing</h3>
+                <p class="text-sm text-indigo-600 font-semibold mb-4 italic">HWB 2-06a | HWB 3-30a</p>
+                <ul class="space-y-4 text-slate-600 text-sm">
+                    <li><strong>Social Stories:</strong> Personalised transition guides for P7 to S1 at your specific Academy.</li>
+                    <li><strong>Nutritional Analysis:</strong> Compare Cullen Skink vs. a deep-fried Mars bar against Dietary Goals.</li>
+                </ul>
+            </div>
+
+            <!-- Math & Numeracy -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 card-hover">
+                <div class="icon-box bg-blue-100 text-blue-600">🔢</div>
+                <h3 class="text-xl font-bold mb-2">Mathematics & Numeracy</h3>
+                <p class="text-sm text-indigo-600 font-semibold mb-4 italic">MNU 2-03a | Benchmarks</p>
+                <ul class="space-y-4 text-slate-600 text-sm">
+                    <li><strong>Math Story Problems:</strong> Calculate ScotRail fares and family tickets for Edinburgh Zoo.</li>
+                    <li><strong>Data Analyzer:</strong> Map diagnostic data against CfE Numeracy Benchmarks for next steps.</li>
+                </ul>
+            </div>
+
+            <!-- Literacy & English -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 card-hover">
+                <div class="icon-box bg-orange-100 text-orange-600">📚</div>
+                <h3 class="text-xl font-bold mb-2">Literacy & English</h3>
+                <p class="text-sm text-indigo-600 font-semibold mb-4 italic">LIT 2-26a | LIT 1-14a</p>
+                <ul class="space-y-4 text-slate-600 text-sm">
+                    <li><strong>Story Co-Writer:</strong> Scaffolding for writing in Scots dialects (Doric, Glaswegian).</li>
+                    <li><strong>Decodable Texts:</strong> Phonics practice using Scottish folklore like Selkies and Kelpies.</li>
+                </ul>
+            </div>
+
+            <!-- Sciences -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 card-hover">
+                <div class="icon-box bg-teal-100 text-teal-600">🔬</div>
+                <h3 class="text-xl font-bold mb-2">Sciences</h3>
+                <p class="text-sm text-indigo-600 font-semibold mb-4 italic">SCN 2-01a | SCN 3-04b</p>
+                <ul class="space-y-4 text-slate-600 text-sm">
+                    <li><strong>Lab Protocol:</strong> Investigations into local biodiversity found in Scottish school gardens.</li>
+                    <li><strong>Concept Analogies:</strong> Explaining hydro-electric schemes using everyday Scottish objects.</li>
+                </ul>
+            </div>
+
+            <!-- Technologies -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 card-hover">
+                <div class="icon-box bg-purple-100 text-purple-600">💻</div>
+                <h3 class="text-xl font-bold mb-2">Technologies</h3>
+                <p class="text-sm text-indigo-600 font-semibold mb-4 italic">TCH 1-13a | TCH 2-09a</p>
+                <ul class="space-y-4 text-slate-600 text-sm">
+                    <li><strong>Teach a Robot:</strong> Use logic to teach an AI how to make shortbread or a cup of tea.</li>
+                    <li><strong>Graphic Novel Maker:</strong> Script stories about Scottish inventors like Baird or Bell.</li>
+                </ul>
+            </div>
+
+            <!-- Languages -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 card-hover">
+                <div class="icon-box bg-red-100 text-red-600">🌍</div>
+                <h3 class="text-xl font-bold mb-2">Languages (L2/L3)</h3>
+                <p class="text-sm text-indigo-600 font-semibold mb-4 italic">MLAN 2-03a | MLAN 3-13a</p>
+                <ul class="space-y-4 text-slate-600 text-sm">
+                    <li><strong>Virtual Exchange:</strong> Practice French, Spanish, or Gaelic with a partner from a twin town.</li>
+                    <li><strong>Sentence Starters:</strong> Comparative travel blogs: "In Scotland we have... In France they have..."</li>
+                </ul>
+            </div>
+
+            <!-- Social Subjects -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 card-hover">
+                <div class="icon-box bg-amber-100 text-amber-600">🏰</div>
+                <h3 class="text-xl font-bold mb-2">Social Subjects</h3>
+                <p class="text-sm text-indigo-600 font-semibold mb-4 italic">SOC 2-03a | SOC 2-08a</p>
+                <ul class="space-y-4 text-slate-600 text-sm">
+                    <li><strong>Historical What If:</strong> "What if the Jacobites had won the Battle of Culloden?"</li>
+                    <li><strong>Map Maker:</strong> Scavenger hunts based on the topography of your own village or town.</li>
+                </ul>
+            </div>
+
+            <!-- Digital Skills -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 card-hover">
+                <div class="icon-box bg-slate-200 text-slate-700">🤖</div>
+                <h3 class="text-xl font-bold mb-2">Digital Skills</h3>
+                <p class="text-sm text-indigo-600 font-semibold mb-4 italic">TCH 3-02a | LIT 3-14a</p>
+                <ul class="space-y-4 text-slate-600 text-sm">
+                    <li><strong>AI Use Reflection:</strong> Analyzing "hallucinations" and bias in AI-generated Scottish news.</li>
+                    <li><strong>Error-Resistant Research:</strong> Fact-checking summaries of local events for deliberate errors.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interdisciplinary Learning Section -->
+    <section class="py-12 px-6 bg-slate-100">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8 text-center text-slate-800">Interdisciplinary Learning (IDL)</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-indigo-600 text-white p-8 rounded-3xl shadow-xl">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <span>🌱</span> Sustainable Scotland
+                    </h3>
+                    <p class="opacity-90 mb-4">Science + Social Subjects + Technologies</p>
+                    <p class="text-sm leading-relaxed">Use the <strong>Project Breakdown Gem</strong> to create a 4-week plan for a community garden project, hitting specific E&Os across three subjects.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-lg border border-slate-100">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-indigo-600">
+                        <span>🏴󠁧󠁢󠁳󠁣󠁴󠁿</span> Robert Burns Week
+                    </h3>
+                    <p class="text-slate-500 mb-4">Literacy + Arts + Social Subjects</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">Use the <strong>Choice Board Gem</strong> to generate activities ranging from translating modern songs into Scots to performing classic poems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / CTA -->
+    <footer class="py-20 px-6 text-center">
+        <h2 class="text-2xl font-bold mb-4">Ready to try your first Gem?</h2>
+        <p class="text-slate-600 mb-8 max-w-2xl mx-auto">Visit EduGems.ai to find pre-made prompts or learn how to build your own custom Gems for your classroom.</p>
+        <a href="https://www.edugems.ai/home" target="_blank" class="inline-block gradient-bg text-white px-10 py-4 rounded-full font-bold shadow-xl hover:scale-105 transition">Explore the EduGems Collection</a>
+        <p class="mt-12 text-slate-400 text-xs">Created for Scottish Educators & Curriculum for Excellence</p>
+    </footer>
+
+</body>
+</html>
